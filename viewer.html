@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Viewer Materi</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="viewer-container">
+      <!-- HEADER -->
+
+      <header class="topbar">
+        <div class="title-area">
+          <h2 id="materiTitle">Dasar Keperawatan</h2>
+        </div>
+
+        <div class="top-action">
+          <div id="slideCounter">
+            Slide
+            <span id="currentSlide">1</span>
+            /
+            <span id="totalSlide">20</span>
+          </div>
+
+          <button id="fullscreenBtn">⛶</button>
+
+          <button id="homeBtn">Kembali</button>
+        </div>
+      </header>
+
+      <!-- CONTENT -->
+
+      <main class="slide-area">
+        <button id="prevBtn" class="nav left">❮</button>
+
+        <div class="slide-wrapper">
+          <img id="slideImage" src="slides/1.png" alt="Slide" />
+
+          <div id="loading">Loading...</div>
+        </div>
+
+        <button id="nextBtn" class="nav right">❯</button>
+      </main>
+
+      <!-- FOOTER -->
+
+      <footer>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- POPUP -->
+
+    <div id="popup">
+      <div class="popup-card">
+        <h2>Konfirmasi</h2>
+
+        <p>Apakah yakin ingin kembali ke Beranda?</p>
+
+        <div class="popup-button">
+          <button id="cancelPopup">Batal</button>
+
+          <button id="confirmPopup">Ya</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/viewer.js"></script>
+  </body>
+</html>

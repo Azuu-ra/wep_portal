@@ -1,0 +1,12 @@
+{
+  "title": "Instrumen Penilaian",
+  "author": "Wahyu Reza Ramadan",
+  "university": "Universitas ....",
+  "description": "Belajar materi presentasi tanpa perlu PowerPoint. Gunakan tombol Mulai Belajar untuk masuk ke viewer slide interaktif.",
+  "totalSlide": 7,
+  "firstSlide": 1,
+  "slideFolder": "slides/Instrumen",
+  "slidePrefix": "Instrumen_Penilaian",
+  "slideExtension": ".jpg",
+  "slideDigits": 4
+}
